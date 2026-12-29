@@ -4,7 +4,7 @@
 
 ESM-C3 combines a fast sequence-level classifier (frozen **ESM-2 150M** + **MLP**) with an interpretable, biophysically constrained **AlphaFold 3 (AF3) multi-state hard gate** (`C1 / C2 / C3 / C4`) to screen and identify C3-specific homotrimeric proteins.
 
-> This repository contains **code and threshold configurations only** (no pretrained model weights or benchmark datasets are bundled).
+> This repository contains the training, calibration, and inference code, calibrated threshold configuration, and the TriP dataset PDB entry list (`data/Positive and negative data.xlsx`; 484 positive and 481 negative PDB IDs). Pretrained model weights are not bundled.
 
 ---
 
@@ -45,6 +45,8 @@ Monomer FASTA
 ESM-C3/
 ├── configs/
 │   └── calibrated_hard_gate_v1.json         # Calibrated biophysical hard-gate thresholds
+├── data/
+│   └── Positive and negative data.xlsx      # TriP dataset PDB entry list (484 Positive, 481 Negative)
 ├── esm_c3/
 │   ├── config.py                            # Default architecture & training hyperparameters
 │   ├── model/

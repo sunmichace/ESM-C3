@@ -27,7 +27,8 @@ checkpoints/
 weights/
 
 # Datasets and runtime outputs (anchored at repo root so esm_c3/data/ is tracked)
-/data/
+/data/*
+!/data/Positive and negative data.xlsx
 /datasets/
 /outputs/
 /output/
