@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Model checkpoints and weights
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.pkl
+*.joblib
+checkpoints/
+weights/
+
+# Datasets and runtime outputs (anchored at repo root so esm_c3/data/ is tracked)
+/data/
+/datasets/
+/outputs/
+/output/
+/results/
+/logs/
+*.fasta
+*.fa
+*.pdb
+*.cif
+*.mmcif
+*.tsv
+*.csv
+*.zip
+*.tar.gz
+
+# Keep repository config files
+!configs/*.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

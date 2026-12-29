@@ -1,0 +1,31 @@
+{
+  "version": "calibrated_hard_gate_v1",
+  "description": "Interpretable C3 hard gate thresholds calibrated on the 964-sequence AF3-evaluable RCSB clean benchmark under design-reasonable biophysical constraints.",
+  "sequence_gate": {
+    "model_name": "esm2_t30_150M_UR50D",
+    "embed_dim": 640,
+    "hidden_dim": 1024,
+    "hidden_dim_2": 256,
+    "dropout": 0.2,
+    "probability_threshold": 0.5,
+    "require_standard_20aa": true
+  },
+  "thresholds": {
+    "sequence_only_pred_required": 1,
+    "c1_plddt_min": 80.0,
+    "c3_plddt_min": 76.282667,
+    "c3_ipae_max": 14.225889,
+    "c3_alt_plddt_margin_min": -6.6628,
+    "alt_plddt_max": 999.0,
+    "alt_ipae_min": -999.0,
+    "allow_missing_alt_states": true,
+    "bsa_per_chain_min": 500.0,
+    "contacts_atom_min": 100,
+    "interface_plddt_min": 79.4442,
+    "assembly_ipae_max": 24.0,
+    "n_chains_required": 3,
+    "homomeric_by_atoms_required": 1,
+    "ignore_cv_filters": true,
+    "ignore_c3_reference_pass": true
+  }
+}

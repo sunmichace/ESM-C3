@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "esm-c3"
+version = "1.0.0"
+description = "ESM-C3: Sequence-level ESM-2 classifier and AlphaFold 3 multi-state structural gate for C3 homotrimer screening"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.1",
+    "fair-esm>=2.0.0",
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "scikit-learn>=1.3",
+    "biopython>=1.81",
+]
+
+[tool.setuptools.packages.find]
+include = ["esm_c3*"]
