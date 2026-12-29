@@ -8,6 +8,12 @@ ESM-C3 combines a fast sequence-level classifier (frozen **ESM-2 150M** + **MLP*
 
 ---
 
+## Overview
+
+This work presents an integrated computational workflow combining protein-language-model-based sequence classification, symmetry-constrained scaffold redesign, and multi-model structural/developability evaluation. First, a TriP dataset was assembled from PDB entries containing 484 positive and 481 negative sequences, and ESM-C3 was developed by encoding sequences with a pretrained protein language model (ESM) and attaching a fine-tuned MLP downstream classifier, with the best configuration reaching an F1 score of 0.945. For AI-guided trimer scaffold redesign, RFdiffusion3 generated alternative backbones with threefold rotational symmetry, ProteinMPNN proposed compatible sequences, and ESM-C3 provided an additional sequence filter; candidates were then evaluated using multiple models, including AlphaFold 3, SAP proxy, GraphSol, and GROMACS, to assess interface quality, solubility, and structural stability. Machine learning using L2-regularized logistic regression was used to optimize workflow parameters and thresholds, achieving a precision of 0.901 and an accuracy of 0.869. Computationally, the designed sequences showed 0.57–0.67 sequence identity to parent 3OL0 but predicted TM-scores of 0.91–0.95; in particular, TriP3 retained a predicted structure highly similar to 3OL0 (TM-score 0.95) despite only 0.67 sequence identity, indicating that the workflow can preserve the overall threefold-symmetric architecture while remodeling local sequence and interface features.
+
+---
+
 ## Architecture Overview
 
 ```text
